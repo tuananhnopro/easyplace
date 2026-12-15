@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.alice.easyplace.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinClientPlayerInteractionManager"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
