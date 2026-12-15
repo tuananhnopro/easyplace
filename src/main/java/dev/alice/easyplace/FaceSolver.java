@@ -399,7 +399,7 @@ public final class FaceSolver {
       Box box = shape.getBoundingBox();
       return box.minX >= 0.0 && box.minY >= 0.0 && box.minZ >= 0.0
          && box.maxX <= 1.0 && box.maxY <= 1.0 && box.maxZ <= 1.0
-         && box.getXLength() >= 1.0 && box.getYLength() >= 1.0 && box.getZLength() >= 1.0;
+         && box.getLengthX() >= 1.0 && box.getLengthY() >= 1.0 && box.getLengthZ() >= 1.0;
    }
 
    /** Chuẩn hoá yaw, khớp với thứ client ghi vào packet nhìn. */
