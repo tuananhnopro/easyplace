@@ -4,14 +4,19 @@
   "version": "1.0.0",
   "name": "Alice Easy Place (reference)",
   "description": "Bản dựng lại Easy Place của Alice dưới dạng addon Meteor. Chỉ để đọc, không phải source gốc.",
-  "authors": ["reference"],
+  "authors": [
+    "reference"
+  ],
   "license": "none",
   "environment": "client",
   "entrypoints": {
-    "main": ["dev.alice.easyplace.AliceEasyPlaceAddon"],
-    "client": ["dev.alice.easyplace.AliceEasyPlaceAddon"]
+    "meteor": [
+      "dev.alice.easyplace.AliceEasyPlaceAddon"
+    ]
   },
-  "mixins": ["alice-easyplace.mixins.json"],
+  "mixins": [
+    "alice-easyplace.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "~1.21",
