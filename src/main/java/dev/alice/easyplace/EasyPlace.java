@@ -968,16 +968,16 @@ public class EasyPlace extends Module {
    /** Alice's {@code ul}: chọn slot, nhớ slot cũ để khôi phục. */
    private void selectSlot(int slot) {
       if (this.savedSlot < 0) {
-         this.savedSlot = this.mc.player.getInventory().selectedSlot;
+         this.savedSlot = this.mc.player.getInventory().getSelectedSlot();
       }
 
-      this.mc.player.getInventory().selectedSlot = slot;
+      this.mc.player.getInventory().setSelectedSlot(slot);
    }
 
    /** Alice's {@code uL}: khôi phục slot hotbar đã đổi khi chọn item. */
    private void ul() {
       if (this.savedSlot >= 0 && this.mc.player != null) {
-         this.mc.player.getInventory().selectedSlot = this.savedSlot;
+         this.mc.player.getInventory().setSelectedSlot(this.savedSlot);
          this.savedSlot = -1;
       }
    }
