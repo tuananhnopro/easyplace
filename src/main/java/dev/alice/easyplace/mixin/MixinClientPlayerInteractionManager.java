@@ -2,7 +2,7 @@ package dev.alice.easyplace.mixin;
 
 import dev.alice.easyplace.EasyPlace;
 import net.minecraft.client.network.ClientPlayerInteractionManager;
-import net.minecraft.entity.player.PlayerEntity;
+import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.util.Hand;
 import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.ActionResult;
@@ -24,7 +24,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @Mixin(ClientPlayerInteractionManager.class)
 public class MixinClientPlayerInteractionManager {
    @Inject(method = "interactBlock", at = @At("HEAD"), cancellable = true, order = 900)
-   private void alice$easyPlaceInteract(PlayerEntity player, Hand hand, BlockHitResult hit,
+   private void alice$easyPlaceInteract(ClientPlayerEntity player, Hand hand, BlockHitResult hit,
       CallbackInfoReturnable<ActionResult> cir) {
       EasyPlace module = EasyPlace.getInstance();
       if (module == null || !module.isActive()) {
