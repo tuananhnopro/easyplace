@@ -22,9 +22,9 @@ jobs:
       # Project không có gradle wrapper nên cài Gradle trực tiếp
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.12'
+          gradle-version: '9.2.0'
 
-      - run: gradle build --no-daemon --stacktrace
+      - run: gradle build --no-daemon --console=plain
 
       - uses: actions/upload-artifact@v4
         with:
